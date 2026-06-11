@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+*.pkl
+*.pt
+
+# ML artifacts (large)
+ml/artifacts/*.npy
+ml/artifacts/*.pt
+ml/artifacts/*.pkl
+ml/data/
+data-pipeline/models/
+data-pipeline/mnist_cache/
+public/data/
+out/
+.next/
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# AWS state
+infrastructure/state/deployed_resources.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.coverage
+htmlcov/
+.pytest_cache/
